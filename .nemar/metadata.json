@@ -1,0 +1,34 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008859",
+  "source": "openneuro",
+  "source_id": "ds008859",
+  "title": "EEG MI-BCI Multidirectional Mouse Cursor Dataset - OpenBCI recordings",
+  "authors": {
+    "Sayem Rafique": {},
+    "Zawwad Bin Saif": {},
+    "Saima Tasfia Roja": {},
+    "Shantanu Rahman": {},
+    "Nazmus Sakib": {},
+    "Rafia Akhter": {},
+    "Md. Kafiul Islam": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008859.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.11.1",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ],
+  "acknowledgements": "The authors acknowledge the Biomedical Instrumentation and Signal Processing Laboratory, Department of Electrical and Electronic Engineering, Independent University, Bangladesh, for hosting and supporting the recordings."
+}
