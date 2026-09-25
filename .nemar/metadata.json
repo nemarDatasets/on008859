@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008859",
-  "source": "openneuro",
-  "source_id": "ds008859",
+  "pipeline_stage": "enriched",
   "title": "EEG MI-BCI Multidirectional Mouse Cursor Dataset - OpenBCI recordings",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Sayem Rafique": {},
     "Zawwad Bin Saif": {},
@@ -13,22 +13,73 @@
     "Rafia Akhter": {},
     "Md. Kafiul Islam": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008859.v1.0.1",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "10.17632/rz2jhpvhp3.2",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008859",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008859",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.11.1",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
   ],
-  "acknowledgements": "The authors acknowledge the Biomedical Instrumentation and Signal Processing Laboratory, Department of Electrical and Electronic Engineering, Independent University, Bangladesh, for hosting and supporting the recordings."
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset comprises EEG recordings collected to support the development and evaluation of a multidirectional motor imagery-based brain-computer interface (MI-BCI) for mouse cursor control. Recordings were acquired using an 8-channel OpenBCI Ultracortex Mark IV wireless EEG system across six conditions including right/left hand and leg motor imagery, eye blinking, and rest. The dataset is intended to support research in BCI development, motor imagery decoding, EEG signal processing, and machine learning applications for cursor control.",
+  "methods_description": "EEG data were acquired using an OpenBCI Ultracortex Mark IV 8-channel wireless EEG system. Participants performed trials under six conditions: right-hand, right-leg, left-hand, and left-leg motor imagery, eye blinking, and rest/break periods. Source CSV EEG data were converted to BrainVision float32 format without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "mouse cursor control"
+    },
+    {
+      "term": "neurorehabilitation"
+    },
+    {
+      "term": "OpenBCI"
+    },
+    {
+      "term": "motor imagery decoding"
+    },
+    {
+      "term": "machine learning"
+    }
+  ],
+  "source_hash": "827d4626c743adde95b0a243877ce69e7a6ab658ca76811c9aa088837c7647f2"
 }
