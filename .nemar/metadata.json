@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG MI-BCI Multidirectional Mouse Cursor Dataset - OpenBCI recordings",
-  "description": "This dataset contains EEG recordings collected to develop and evaluate a multidirectional motor imagery-based brain-computer interface (MI-BCI) for mouse cursor control. Data were acquired with an 8-channel OpenBCI Ultracortex Mark IV wireless system while participants performed right/left hand and leg motor imagery, voluntary eye blinking, and rest. It supports research on motor imagery decoding, EEG signal processing, machine learning, and neurorehabilitation applications.",
-  "methods_description": "EEG was recorded with an OpenBCI Ultracortex Mark IV 8-channel wireless system across six conditions: right-hand, right-leg, left-hand and left-leg motor imagery, eye blinking, and rest/break. Source CSV EEG data were converted to BIDS BrainVision float32 format without filtering or resampling.",
+  "description": "This dataset contains EEG recordings collected to develop and evaluate a multidirectional motor imagery-based brain-computer interface (MI-BCI) for mouse cursor control. Data were acquired with an 8-channel OpenBCI Ultracortex Mark IV wireless system while participants performed right-hand, left-hand, right-leg and left-leg motor imagery, voluntary eye blinking, and rest. It supports research in BCI, motor imagery decoding, EEG signal processing and machine learning.",
+  "methods_description": "EEG was recorded with an OpenBCI Ultracortex Mark IV 8-channel wireless system during trials under six conditions: right-hand, right-leg, left-hand and left-leg motor imagery, eye blinking, and rest/break. Source CSV EEG columns were converted to BrainVision float32 without filtering or resampling.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,20 +17,18 @@
   },
   "keywords": [
     {
-      "term": "EEG"
-    },
-    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "EEG"
     },
     {
       "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "mouse cursor control"
@@ -40,11 +38,6 @@
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds008859.v1.0.2",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
     {
       "identifier": "10.17632/rz2jhpvhp3.2",
       "identifier_type": "DOI",
@@ -61,7 +54,7 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.18112/openneuro.ds008859.v1.0.1",
+      "identifier": "10.18112/openneuro.ds008859.v1.0.2",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
@@ -83,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a93cd563d56dc15b20f30cd53688c74d0c7e98123d032c66315b9317c50ce069"
+  "source_hash": "db383e91f2a7faddc222b212ec7569280340d20b219639528d1b78fe4fd0ff03"
 }
